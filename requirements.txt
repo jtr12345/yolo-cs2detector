@@ -1,0 +1,15 @@
+# YOLOv8 核心框架
+ultralytics>=8.0.0
+
+# 图像处理与视频读取
+opencv-python>=4.6.0
+Pillow>=9.0.0
+
+# 深度学习框架 (PyTorch)
+# 注意：建议根据你的系统环境（CUDA版本）手动安装对应的 torch
+# 例如: pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+torch>=2.0.0
+torchvision>=0.15.0
+
+# 网络请求（用于自动下载预训练权重等）
+requests>=2.28.0
