@@ -81,20 +81,3 @@ python video_detector.py
 ```
 
 启动后点击"选择视频"按钮加载视频文件，即可实时查看人物阵营检测结果。支持暂停、继续和停止操作。
-
-##  项目结构
-
-```
-.
-── train.py              # 训练脚本
-── video_detector.py     # 视频实时检测 GUI
-── requirements.txt      # 环境依赖
-── README.md             # 项目说明
-── data/                 # 数据集配置
-│   ── data.yaml
-── weights/              # 模型权重
-│   ── best.pt
-── runs/                 # 训练输出（自动创建）
-│   ── detect/
-── docs/                 # 结果文件
-    ── results.csv
